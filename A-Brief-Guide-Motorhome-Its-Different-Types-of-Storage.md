@@ -1,5 +1,3 @@
-# **A-Brief-Guide-Motorhome-Its-Different-Types-of-Storage**
-
 Summary:
 
 If you are planning to buy your first RV, go through this guide on motorhome & its different types of storage options. Have a look.
